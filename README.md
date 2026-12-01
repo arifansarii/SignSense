@@ -1,6 +1,12 @@
 # SignSense 🤟
 ### Real-Time American Sign Language (ASL) to Text Translator
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+
 SignSense is a computer vision and deep learning-based application that recognizes American Sign Language (ASL) hand gestures through a webcam and converts them into readable text in real time.
 
 The application recognizes all 26 alphabet gestures (A–Z), along with special gestures such as Space and Delete, enabling users to form words and sentences without requiring any additional hardware.
