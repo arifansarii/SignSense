@@ -1,0 +1,67 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Dataset archives and raw datasets
+asl_dataset/
+*.zip
+
+# Training artifacts
+hist
+hist_backup
+
+# Debugging images
+live_input.jpg
+live_crop_original.jpg
+live_mask_test.jpg
+compare_D.jpg
+CHECK_D.jpg
+CHECK_ORIGINAL_D.jpg
+DEBUG_WEBCAM_CROP.jpg
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+.DS_Store
+
+# Large datasets
+asl_dataset/
+gestures/
+webcam_adaptation/
+webcam_data/
+
+# Training data
+train_images/
+train_labels/
+val_images/
+val_labels/
+test_images/
+test_labels/
+
+# Debug images
+*.jpg
+*.jpeg
+*.png
+
+# Backup scripts
+*_backup.py
+*_old.py
+*_before_*.py
+
+# Training and testing data files
+train_images
+train_labels
+val_images
+val_labels
+test_images
+test_labels
